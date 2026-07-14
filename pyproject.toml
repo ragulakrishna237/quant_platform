@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant_platform"
+version = "0.1.0"
+description = "A Python framework for quantitative trading strategies."
+authors = [
+    { name = "Quant Developer" }
+]
+dependencies = [
+    "pydantic>=2.0.0",
+    "pandas>=2.0.0",
+    "structlog>=23.0.0",
+    "prometheus_client>=0.17.0",
+    "tenacity>=8.2.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
+]
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "black",
+    "flake8"
+]
