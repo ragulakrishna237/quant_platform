@@ -13,6 +13,12 @@ ERROR_COUNTER = Counter(
     ['component', 'error_type']
 )
 
+RECON_BREAKS_TOTAL = Counter(
+    'recon_breaks_total',
+    'Total number of reconciliation breaks detected',
+    ['strategy_id', 'symbol']
+)
+
 LATENCY_HISTOGRAM = Histogram(
     'quant_operation_latency_seconds',
     'Latency of operations in seconds',

@@ -1,0 +1,6 @@
+{"symbol": "AAPL", "price": 100.0, "volume": 100, "timestamp": "2026-07-20T10:00:00Z"}
+{"symbol": "AAPL", "price": 102.0, "volume": 100, "timestamp": "2026-07-20T10:00:01Z"}
+{"symbol": "AAPL", "price": 108.0, "volume": 100, "timestamp": "2026-07-20T10:00:02Z"}
+{"symbol": "AAPL", "price": 105.0, "volume": 100, "timestamp": "2026-07-20T10:00:03Z"}
+{"symbol": "AAPL", "price": 95.0, "volume": 100, "timestamp": "2026-07-20T10:00:04Z"}
+{"symbol": "MSFT", "price": 300.0, "volume": 100, "timestamp": "2026-07-20T10:00:05Z"}

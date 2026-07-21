@@ -17,12 +17,27 @@ dependencies = [
     "tenacity>=8.2.0",
     "fastapi>=0.100.0",
     "uvicorn>=0.23.0",
+    "httpx>=0.24.0",
 ]
 requires-python = ">=3.10"
 
 [project.optional-dependencies]
 dev = [
     "pytest>=7.0",
-    "black",
-    "flake8"
+    "pytest-cov>=4.0",
+    "pytest-asyncio>=0.21.0",
+    "ruff>=0.1.0"
 ]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --cov=quant_core --cov=quant_api --cov-report=term-missing"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = []

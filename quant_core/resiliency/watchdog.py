@@ -10,8 +10,9 @@ class Watchdog:
     Monitors process health by expecting a heartbeat within a specified timeout.
     If the heartbeat is missed, an alert or callback is triggered.
     """
-    def __init__(self, timeout_seconds: float = 10.0, on_failure: Callable = None):
+    def __init__(self, timeout_seconds: float = 10.0, on_failure: Callable = None, check_interval: float = 1.0):
         self.timeout_seconds = timeout_seconds
+        self.check_interval = check_interval
         self.on_failure = on_failure
         self.last_heartbeat = time.time()
         self.is_running = False
@@ -44,7 +45,7 @@ class Watchdog:
 
     def _monitor(self):
         while self.is_running:
-            time.sleep(1.0)  # Check interval
+            time.sleep(self.check_interval)  # Check interval
             
             with self._lock:
                 elapsed = time.time() - self.last_heartbeat
